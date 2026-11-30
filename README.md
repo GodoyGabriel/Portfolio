@@ -1,68 +1,40 @@
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# Gabriel Godoy — Portfolio
 
-## Available Scripts
+Portfolio editorial estático en español, preparado para GitHub Pages. No necesita compilación ni instalación de dependencias. JavaScript es opcional: agrega movimiento al entrar en las secciones; el contenido permanece visible sin él.
 
-In the project directory, you can run:
+## Vista previa
 
-### `npm start`
+Desde esta carpeta:
 
-Runs the app in the development mode.<br />
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+```sh
+python3 -m http.server 4173 --bind 127.0.0.1
+```
 
-The page will reload if you make edits.<br />
-You will also see any lint errors in the console.
+Abrí http://127.0.0.1:4173.
 
-### `npm test`
+## Publicar en GitHub Pages
 
-Launches the test runner in the interactive watch mode.<br />
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+La publicación requiere confirmar el repositorio y aprobar que el contenido sea público.
 
-### `npm run build`
+1. Subí el contenido de esta carpeta a la raíz del repositorio elegido.
+2. En **Settings → Pages**, elegí **Deploy from a branch**.
+3. Seleccioná la rama que contiene los archivos y la carpeta **/(root)**; guardá.
+4. Usá la URL que muestre GitHub Pages cuando termine la publicación.
 
-Builds the app for production to the `build` folder.<br />
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Los recursos usan rutas relativas y funcionan tanto en un sitio de usuario como en un sitio de proyecto. No se incluye dominio personalizado ni un workflow de despliegue.
 
-The build is minified and the filenames include the hashes.<br />
-Your app is ready to be deployed!
+## Contenido y fuentes
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- Trayectoria: perfil de LinkedIn, consultado durante la preparación.
+- Tech Lead en Remitee: actualización aportada por Gabriel; LinkedIn todavía indica Software Developer. No se infiere una fecha de promoción.
+- Forja: cifras agregadas de PostHog compartidas por Gabriel. Julio: 154; agosto: 83; septiembre: 99; octubre: 105; noviembre parcial: 102. Media aritmética: 108,6, presentada redondeada a 109. El año no fue informado.
+- No se publican datos de usuarios ni sesiones individuales extraídos de analítica. `forja-panel.webp` es la imagen promocional que ya publica https://info.forja.team/img/panel-alumnos.webp; no proviene de una cuenta privada.
+- Contacto: LinkedIn. Forja enlaza a https://info.forja.team/, dirección indicada por Gabriel para el portfolio. No se inventaron correo ni GitHub.
 
-### `npm run eject`
+Editá los textos en `index.html` y el diseño en `styles.css`. Las fuentes se descargan de Google Fonts; si no están disponibles se usan las alternativas locales definidas en CSS. El sitio no carga analítica ni formularios.
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+## Verificación
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+El header fijo tiene fondo a todo el ancho e interior alineado, con altura de 76 px en escritorio y 68 px en móvil. Los enlaces internos reservan espacio para no tapar los títulos.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/code-splitting
-
-### Analyzing the Bundle Size
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size
-
-### Making a Progressive Web App
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app
-
-### Advanced Configuration
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/advanced-configuration
-
-### Deployment
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/deployment
-
-### `npm run build` fails to minify
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify
+Revisar enlaces internos y archivos locales, navegación por teclado, ausencia de desborde horizontal en móvil y escritorio, preferencia de movimiento reducido y apertura de LinkedIn. Para ejecutar las pruebas locales de movimiento: `node --test portfolio/*.test.cjs` desde el directorio padre. La revisión visual y de teclado sigue siendo necesaria.

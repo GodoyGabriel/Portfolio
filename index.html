@@ -14,9 +14,11 @@
 </head>
 <body>
   <a class="skip-link" href="#contenido">Ir al contenido</a>
-  <header class="site-header wrap">
+  <header class="site-header">
+    <div class="header-inner wrap">
     <a class="wordmark" href="#inicio" aria-label="Gabriel Godoy, inicio">GG<span>↗</span></a>
     <nav aria-label="Principal"><a href="#trabajo">Trabajo</a><a href="#trayectoria">Trayectoria</a><a href="#contacto">Hablemos <span aria-hidden="true">↗</span></a></nav>
+    </div>
   </header>
   <main id="contenido">
     <section class="hero wrap" id="inicio" aria-labelledby="hero-title">
@@ -41,6 +43,10 @@
       <div class="wrap section">
         <div class="section-label"><span>02 — Producto propio</span><span>En producción</span></div>
         <div class="project-heading"><h2 id="project-title"><a href="https://info.forja.team/" target="_blank" rel="noopener noreferrer" aria-label="Visitar Forja (abre en una pestaña nueva)">Forja<span aria-hidden="true">↗</span></a></h2><p>Entrenamiento.<br>Software.<br>Personas reales.</p></div>
+        <figure class="product-showcase">
+          <figcaption><span class="eyebrow">Del código al uso cotidiano</span><h3>Alumnos, rutinas<br>y progreso.<br><em>En un solo lugar.</em></h3><p>Un panel para que los entrenadores organicen sus alumnos, asignen rutinas y sigan su actividad.</p><a class="text-link" href="https://info.forja.team/" target="_blank" rel="noopener noreferrer">Conocé Forja <span aria-hidden="true">↗</span></a><small>Imagen pública de la presentación de Forja.</small></figcaption>
+          <div class="product-screen"><img src="./forja-panel.webp" alt="Panel de profesor de Forja con pestañas de alumnos y rutinas, indicadores de actividad y lista de alumnos" width="480" height="980" loading="lazy" decoding="async"></div>
+        </figure>
         <div class="project-body"><div><p class="project-lead">Una aplicación de entrenamiento que no se quedó en una demo.</p><p>Forja acompaña la experiencia de entrenar: iniciar una sesión, recorrer ejercicios, gestionar descansos y completar un entrenamiento. Un producto en uso, con analítica para entender qué pasa después del lanzamiento.</p><div class="tags"><span>Producto digital</span><span>Entrenamiento</span><span>Analítica · PostHog</span></div></div>
         <div class="metric"><strong>109<span>≈</span></strong><p>usuarios únicos mensuales<br>en promedio</p><small>Julio–noviembre · Noviembre parcial<br>Fuente: cifras de PostHog compartidas por el creador.</small></div></div>
         <div class="monthly" aria-label="Usuarios únicos por mes: julio 154, agosto 83, septiembre 99, octubre 105 y noviembre 102, período parcial">
@@ -62,5 +68,6 @@
     <section class="contact wrap section" id="contacto" aria-labelledby="contact-title"><div class="section-label"><span>04 — Próximo paso</span><span aria-hidden="true">↗</span></div><h2 id="contact-title">¿Lo hacemos<br><em>real?</em></h2><div class="contact-bottom"><p>Si necesitás desarrollar un producto o sumar una mirada técnica a tu proyecto, conversemos.</p><a class="contact-button" href="https://www.linkedin.com/in/gabrielgodoyfullstack/" target="_blank" rel="noopener noreferrer">Hablemos en LinkedIn <span aria-hidden="true">↗</span></a></div></section>
   </main>
   <footer class="wrap"><span>Gabriel Godoy</span><span>Buenos Aires · Argentina</span><a href="#inicio">Volver arriba ↑</a></footer>
+  <script src="./motion.js" defer></script>
 </body>
 </html>
